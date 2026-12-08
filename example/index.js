@@ -11,3 +11,9 @@ console.log(ownerRepo("IonicaBizau"));
 //   repo: null,
 //   owner: 'IonicaBizau',
 //   full_name: 'IonicaBizau' }
+
+// Check if the owner/repository exists on GitHub
+ownerRepo.validate("IonicaBizau/git-stats").then(exists => {
+    console.log(exists);
+    // true
+});
